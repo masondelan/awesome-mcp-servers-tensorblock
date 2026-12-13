@@ -9,7 +9,7 @@
     "docs": "https://selvedge.sh/start/quickstart/?utm_campaign=placement-tensorblock"
   },
   "install": {
-    "commands": ["uvx --from selvedge==0.3.16 selvedge-server"],
+    "commands": ["uvx --from selvedge==0.3.20 selvedge-server"],
     "env": [],
     "confidence": "medium"
   },
@@ -34,7 +34,7 @@
   "verification": {
     "status": "self_reported",
     "notes": [
-      "Metadata follows Selvedge v0.3.16 server.json, pyproject.toml, and selvedge/server.py.",
+      "Metadata follows Selvedge v0.3.20 server.json, pyproject.toml, and selvedge/server.py.",
       "Requires uv. Use a supported Python release (3.11–3.14); the package also accepts Python 3.10 for compatibility.",
       "SELVEDGE_DB is optional. Set it to the absolute path of the project's .selvedge/selvedge.db when the client starts outside the project. See the quickstart for initialization and agent instructions."
     ]
